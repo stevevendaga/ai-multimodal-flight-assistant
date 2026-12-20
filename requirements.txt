@@ -1,0 +1,6 @@
+Pillow
+gradio>=5.35,<6
+jupyterlab
+openai
+python-dotenv
+requests
