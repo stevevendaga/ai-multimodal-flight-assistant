@@ -1,4 +1,4 @@
-# An airline assistant with speech and images
+# Multimodal AI travel assistant with voice and images
 
 A Gradio Blocks interface combines SQLite fare lookup, generated destination art and spoken responses.
 
